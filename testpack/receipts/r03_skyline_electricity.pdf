@@ -1,0 +1,56 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 4 0 R >> >> /Contents 5 0 R >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Courier >>
+endobj
+5 0 obj
+<< /Length 785 >>
+stream
+BT
+/F1 11 Tf
+15 TL
+60 800 Td
+(SKYLINE ELECTRICITY BOARD) Tj T*
+(Consumer No: 1100293847) Tj T*
+(Ward 14, Thane) Tj T*
+(GSTIN: 27AAAAA0000A1Z5) Tj T*
+(----------------------------------) Tj T*
+(         ELECTRICITY BILL) Tj T*
+(Bill No: SEB-2026-10-55821) Tj T*
+(Date: 08/10/2026) Tj T*
+(Billing Period: 01/09/2026 to 30/09/2026) Tj T*
+(Due Date: 22/10/2026) Tj T*
+(----------------------------------) Tj T*
+(Energy Charges 412 kWh    2,946.00) Tj T*
+(Fixed Charges               200.00) Tj T*
+(Electricity Duty            146.25) Tj T*
+(----------------------------------) Tj T*
+(Sub Total                 3,292.25) Tj T*
+(==================================) Tj T*
+(GRAND TOTAL Rs.           3,292.25) Tj T*
+(==================================) Tj T*
+(Thank you! Visit again.) Tj T*
+ET
+endstream
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000241 00000 n 
+0000000309 00000 n 
+trailer
+<< /Size 6 /Root 1 0 R >>
+startxref
+1145
+%%EOF

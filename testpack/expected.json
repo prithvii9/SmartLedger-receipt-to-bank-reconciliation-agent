@@ -1,0 +1,86 @@
+{
+  "r01_brewhaus_coffee.jpg": {
+    "vendor": "Brewhaus Coffee Co.",
+    "date": "2026-10-03",
+    "total": "1240.05",
+    "bucket": "Matched",
+    "bank_row": 5,
+    "note": "exact match behind a Square prefix"
+  },
+  "r02_metro_office_supplies.pdf": {
+    "vendor": "Metro Office Supplies Pvt Ltd",
+    "date": "2026-10-05",
+    "total": "8496.00",
+    "bucket": "Matched",
+    "bank_row": 10,
+    "note": "2-day posting lag, abbreviated vendor"
+  },
+  "r03_skyline_electricity.pdf": {
+    "vendor": "Skyline Electricity Board",
+    "date": "2026-10-08",
+    "total": "3292.25",
+    "bucket": "Matched",
+    "bank_row": 20,
+    "note": "utility bill paid 2 days later"
+  },
+  "r04_lotus_restaurant.jpg": {
+    "vendor": "Lotus Restaurant",
+    "date": "2026-10-09",
+    "total": "2047.50",
+    "bucket": "Discrepancy",
+    "bank_row": 21,
+    "note": "card charged 10% more (tip added)"
+  },
+  "r05_cloudnest_hosting.pdf": {
+    "vendor": "CloudNest Hosting",
+    "date": "2026-10-12",
+    "total": "5900.00",
+    "bucket": "Discrepancy",
+    "bank_row": 25,
+    "note": "partial payment of the invoice"
+  },
+  "r06_urban_fuel.jpg": {
+    "vendor": "Urban Fuel Station",
+    "date": "2026-10-14",
+    "total": "4100.00",
+    "bucket": "Matched",
+    "bank_row": 27,
+    "note": "UPI prefix and abbreviation"
+  },
+  "r07_greenleaf_grocers_scan.pdf": {
+    "vendor": "Greenleaf Grocers",
+    "date": "2026-10-16",
+    "total": "1876.15",
+    "bucket": "Matched",
+    "bank_row": 31,
+    "note": "scanned image-only PDF -> OCR fallback"
+  },
+  "r08_printpro_stationers.jpg": {
+    "vendor": "PrintPro Stationers",
+    "date": "2026-10-18",
+    "total": "650.00",
+    "bucket": "Unreconciled",
+    "bank_row": null,
+    "note": "paid in cash - no bank line; a same-amount decoy exists"
+  },
+  "r09_techmart_electronics.pdf": {
+    "vendor": "TechMart Electronics",
+    "date": "2026-10-02",
+    "total": "18999.00",
+    "bucket": "Discrepancy",
+    "bank_row": 29,
+    "note": "cheque cleared 13 days after the invoice"
+  },
+  "r10_quickcab_rides.jpg": {
+    "vendor": "QuickCab Rides",
+    "date": "2026-10-20",
+    "total": "412.00",
+    "bucket": "Matched",
+    "bank_row": 37,
+    "note": "two QuickCab bank lines, only one amount fits"
+  },
+  "_bank_only_rows": [
+    33,
+    35
+  ]
+}

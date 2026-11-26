@@ -1,0 +1,80 @@
+# SmartLedger configuration. Every value here can be overridden from the
+# Streamlit sidebar for a single session without editing this file.
+
+defaults:
+  currency: INR            # used when a receipt shows no currency symbol/code
+  dayfirst: true           # 03/04/2026 -> 3 April (set false for US-style dates)
+
+extraction:
+  ocr_language: eng
+  ocr_dpi: 300             # resolution for rendering image-only PDF pages
+  min_pdf_text_chars: 25   # below this a PDF page is treated as a scan and OCR'd
+  tesseract_cmd: null      # set an absolute path if tesseract is not on PATH
+
+bank_csv:
+  # Column names in the raw bank export. Matching is case-insensitive.
+  date_column: Date
+  description_column: Description
+  debit_column: Debit       # money out
+  credit_column: Credit     # money in (ignored for receipt matching)
+  amount_column: null       # use instead of debit/credit for single signed column
+  date_format: null         # e.g. "%d/%m/%Y"; null = infer using defaults.dayfirst
+
+reconciliation:
+  # A pair is "Matched" only when all three hold:
+  amount_tolerance_abs: 0.01     # |receipt - bank| allowed, in currency units
+  date_window_days: 4            # card / UPI posting lag allowed
+  vendor_match_threshold: 80     # token_sort_ratio 0-100
+
+  # A pair that fails one of the above but is still the best explanation for a
+  # bank line is a "Discrepancy" when it stays within these outer limits:
+  discrepancy_amount_pct: 25     # e.g. tips, partial payments, late fees
+  discrepancy_date_days: 21      # e.g. cheque cleared late
+  vendor_min_threshold: 60       # below this the vendor is considered different
+
+  weights:                       # combined candidate score (sums to 1.0)
+    vendor: 0.45
+    amount: 0.35
+    date: 0.20
+
+  # Prefixes payment processors add to bank descriptions; removed before matching.
+  strip_prefixes: ["SQ *", "SQ*", "TST*", "POS ", "UPI/", "NEFT/", "IMPS/", "ACH ", "PAYPAL *", "BILLPAY "]
+  # Words that carry no vendor identity.
+  noise_tokens: [pvt, ltd, llp, inc, co, the, payment, purchase, card, debit, pos, billpay, online, ref, txn, india]
+  # Bank abbreviation -> receipt wording, applied before fuzzy scoring.
+  aliases:
+    elec: electricity
+    brd: board
+    mkt: market
+    svc: services
+    supp: supplies
+    stn: station
+
+report:
+  output_dir: out
+
+assistant:
+  # offline = built-in help search, no network, no key, nothing leaves the machine.
+  # ollama  = local model via http://localhost:11434 (free, private).
+  # groq | gemini | openrouter = hosted free tiers; key read from the env var below.
+  provider: offline
+  temperature: 0.2
+  max_history_turns: 6          # only the last N turns are sent to the model
+  max_input_chars: 800
+  providers:
+    ollama:
+      base_url: http://localhost:11434/v1
+      model: llama3.2:3b
+      api_key_env: null
+    groq:
+      base_url: https://api.groq.com/openai/v1
+      model: llama-3.1-8b-instant
+      api_key_env: GROQ_API_KEY
+    gemini:
+      base_url: https://generativelanguage.googleapis.com/v1beta/openai
+      model: gemini-2.5-flash
+      api_key_env: GEMINI_API_KEY
+    openrouter:
+      base_url: https://openrouter.ai/api/v1
+      model: meta-llama/llama-3.3-70b-instruct:free
+      api_key_env: OPENROUTER_API_KEY

@@ -1,0 +1,55 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 4 0 R >> >> /Contents 5 0 R >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Courier >>
+endobj
+5 0 obj
+<< /Length 726 >>
+stream
+BT
+/F1 11 Tf
+15 TL
+60 800 Td
+(TECHMART ELECTRONICS) Tj T*
+(Shop 4, Lamington Road) Tj T*
+(Mumbai 400007) Tj T*
+(GSTIN: 27AAAAA0000A1Z5) Tj T*
+(----------------------------------) Tj T*
+(           TAX INVOICE) Tj T*
+(Invoice No: TM-2026-0912) Tj T*
+(Date: 02/10/2026) Tj T*
+(Paid by: Cheque 004512) Tj T*
+(----------------------------------) Tj T*
+(27in Monitor             16,100.85) Tj T*
+(----------------------------------) Tj T*
+(Sub Total                16,100.85) Tj T*
+(CGST 9%                   1,449.08) Tj T*
+(SGST 9%                   1,449.07) Tj T*
+(==================================) Tj T*
+(GRAND TOTAL Rs.          18,999.00) Tj T*
+(==================================) Tj T*
+(Thank you! Visit again.) Tj T*
+ET
+endstream
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000241 00000 n 
+0000000309 00000 n 
+trailer
+<< /Size 6 /Root 1 0 R >>
+startxref
+1086
+%%EOF
